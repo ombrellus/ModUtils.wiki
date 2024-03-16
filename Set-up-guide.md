@@ -1,16 +1,16 @@
 # Set-up guide for modders
 
 ## Requirements
-**Gumm** (https://github.com/KoBeWi/Godot-Universal-Mod-Manager)
+**[Gumm](https://github.com/KoBeWi/Godot-Universal-Mod-Manager)** 
 - Needed to load and create mods.
 
-**Game decompiler** (https://github.com/bruvzg/gdsdecomp)
+**[Game decompiler](https://github.com/bruvzg/gdsdecomp)** 
 - The decopiled game will be used as reference to make mods.
 
-**ModUtils** (https://gamebanana.com/mods/500748)
+**[ModUtils](https://gamebanana.com/mods/500748)** 
 - Library the mods in the tutorial will be based off.
 
-**Godot Engine 4.3 dev** (https://godotengine.org/download/archive/4.3-dev4/)
+**[Godot Engine 4.3 dev](https://godotengine.org/download/archive/4.3-dev4/)** 
 - The engine that will be used to see the game code, edit scripts, make custom content and export your assets
 
 ## Set up template script
