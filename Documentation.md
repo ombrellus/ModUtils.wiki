@@ -96,6 +96,10 @@ Takes as input 3 arguments:
 - [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modName: The name of your mod
 - [String](https://docs.godotengine.org/en/stable/classes/class_string.html) name: The internal name of your enemy
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html) _weigth: the possibility of it spawning (between 0.0-1.0)
+
+Loads 2 files:
+- modres/modname/enemies/enemyname/enemyname.scn: Enemy scene
+- modres/modname/enemies/enemyname/curve.scn: Enemy spawn curve
 ```gdscript
 modUtils.addEnemyToPool("yourmod", "shooter",0.8)
 ```
