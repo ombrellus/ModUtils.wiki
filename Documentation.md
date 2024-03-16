@@ -98,8 +98,8 @@ Takes as input 3 arguments:
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html) _weigth: the possibility of it spawning (between 0.0-1.0)
 
 Loads 2 files:
-- Modres/Modname/Enemies/Enemyname/Enemyname.scn: Enemy scene
-- Modres/Modname/Enemies/Enemyname/Curve.scn: Enemy spawn curve
+- Modres/Modname/Enemies/Enemyname/**Enemyname.scn**: Enemy scene
+- Modres/Modname/Enemies/Enemyname/**curve.tres**: Enemy spawn curve
 ```gdscript
 modUtils.addEnemyToPool("yourmod", "shooter",0.8)
 ```
