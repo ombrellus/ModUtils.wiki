@@ -21,7 +21,7 @@ If the download of the template script isn't available, or you want to understan
 This class will be the class that is gonna be added with the other autoload scripts.
 
 
-```godot
+```gdscript
 class YourMod extends Node:
 	var gumm
 	var modUtils
@@ -35,7 +35,7 @@ The class in gonna need 3 variables:
 
 ## Instantiate your class
 
-```godot
+```gdscript
  func _initialize(scene_tree):
 	var spawner = YourMod.new()
 	spawner.gumm = self
@@ -57,15 +57,16 @@ res://modres/yourmod
  Export it as "pack.pck" and place it inside the folder of your mod.gd.
 
  After you're done exporting your assets, you can load them in the ready function of your mod class:
-
+```gdscript
 	func _ready():
 		ProjectSettings.load_resource_pack(gumm.get_full_path("mod://pack.pck"))
+```
 > load_resources_pack returns a bool to check if the loading was succesful, you can use that to test it
 
 ### Find ModUtils class
  In this final step you'll need to find the ModUtils class, that, depending on the mods hierarchy, will be instantiated before or after your mod.
 
-
+```gdscript
 	func _ready():
 		ProjectSettings.load_resource_pack(gumm.get_full_path("mod://pack.pck"))
 		get_tree().node_added.connect(on_new_node)
@@ -86,7 +87,7 @@ res://modres/yourmod
 	
 	func postReady():
 		#rest of ready code goes here
-		modUtils.onMain.connect(onMainLoad)
+```
 > Note: postReady works like an extension of the _ready function, but with longers mod lists, if modUtils is not loaded first, postReady might be called after _process, so try to check for such possibility
 
 In the ready function we will check if ModUtils was loaded before this mod, if not, we will see when it's loaded, and after we find the mod, we save it as modUtils for later use, and call the function postReady to run the rest of the ready code
