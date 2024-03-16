@@ -47,22 +47,22 @@
 
 # Properties description
 
-### [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) customUpgrades
+## [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) customUpgrades
 Holds the various modded upgrades data
 > To-Do Dictionary structure
 
-### [Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) customOptions
+## [Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) customOptions
 Holds the various modded options data
 > To-Do Dictionary structure
 
-### [Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) customBosses
+## [Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) customBosses
 Holds the various modded bosses data
 > To-Do Dictionary structure
 
-### [Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) customBossQueue
+## [Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) customBossQueue
 Holds the modded boss queue data
 > To-Do Dictionary structure
 
-### [Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) customEnemies
+## [Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) customEnemies
 Holds the various modded enemies data
 > To-Do Dictionary structure
