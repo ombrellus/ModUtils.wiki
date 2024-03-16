@@ -10,6 +10,8 @@ Download the mod from the releases page or the GameBanana page if a mod requires
 ## Modder guide
 After doing what is stated above, follow the set-up guide to get your mod up and running with ModUtils
 
+Set up guide: https://github.com/ombrellus/ModUtils/wiki/Set-up-guide
+
 GameBanana guide: https://gamebanana.com/tuts/17300
 
 ## Features
