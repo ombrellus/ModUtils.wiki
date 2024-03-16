@@ -27,3 +27,20 @@
 |void|addCustomSliderOptionDirectToMenu(modName:String,optionMenuName:String,page:String, optionInternal:String,sliderSettings:Vector4 = Vector4(0,50,25,1), extraActivationCallable:Callable=func(val):pass)|
 |void|addCustomChoiceOption(modName:String,optionMenuName:String,page:String, optionInternal:String,choices:Dictionary, defaultChoice:String,extraActivationCallable:Callable=func(val):pass|
 |void|addCustomChoiceOptionDirectToMenu(modName:String,optionMenuName:String,page:String, optionInternal:String,choices:Dictionary, defaultChoice:String,extraActivationCallable:Callable=func(val):pass)|
+|bool|isTitle(node:Node)|
+|bool|isMain(node:Node)|
+|bool|isShop(node:Node)|
+|Window|addGameWindow(name:String,rad:int,size:Vector2,parent:Node,camera:bool=true,onTop:bool=true)|
+|Dictionary|addTitleWindow(name:StringName,pos:Vector2i,buttonArgs={"has"=false,"name"="button"})|
+## Signals
+|Args|Name|
+|---|---|
+|Node|onTitle|
+|Node|onMain|
+|Node|onShop|
+|Node|onOptions|
+|Node|enemySpawned|
+|Node|bossSpawned|
+|Node|coinSpawned|
+|Node|enemyDied|
+|Node|bossDied|
