@@ -2,48 +2,48 @@
 |Type|Description|
 |---|---|
 |Dictionary|customUpgrades|
-|Dictionary[]|customOptions|
-|Dictionary[]|customBosses|
-|Dictionary[]|customBossQueue|
-|Dictionary[]|customEnemies|
-|Window|optionPage|
-|Node|gameScene|
+|[Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)|customOptions|
+|[Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)|customBosses|
+|[Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)|customBossQueue|
+|[Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)|customEnemies|
+|[Window](https://docs.godotengine.org/en/stable/classes/class_window.html)|optionPage|
+|[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|gameScene|
 ## Functions
 |Type|Description|
 |---|---|
-|void|addEnemyToPool(modName:String, name:String, _weigth:float)|
-|void|resetModEnemies(modName:String)|
-|void|addBossToPool(modName:String, name:String, possibility:float = 1.0, amount:int = 1)|
-|void|addBossToQueue(modName:String, name:String, pos:int)|
-|void|resetModBosses(modName:String)|
-|void|resetModBossQueue(modName:String)|
-|void|addUpgradesToPool(modName:String, upgrades:Dictionary)|
-|void|addDirectUpgradesToPool(upgrades:Dictionary, shop:Window)|
-|void|resetModUpgrades(modName:String)|
-|void|addCustomCursor(modName:String, name:String, _center:Vector2 = Vector2(100,100)|
-|void|addCustomToggleOption(modName:String,optionMenuName:String,page:String, optionInternal:String,startsEnabled:bool=false, extraActivationCallable:Callable=func(val):pass)|
-|void|addCustomToggleOptionDirectToMenu(modName:String,optionMenuName:String,page:String, optionInternal:String,startsEnabled:bool=false, extraActivationCallable:Callable=func(val):pass)|
-|void|addCustomSliderOption(modName:String,optionMenuName:String,page:String, optionInternal:String,sliderSettings:Vector4= Vector4(0,50,25,1), extraActivationCallable:Callable=func(val):pass)|
-|void|addCustomSliderOptionDirectToMenu(modName:String,optionMenuName:String,page:String, optionInternal:String,sliderSettings:Vector4 = Vector4(0,50,25,1), extraActivationCallable:Callable=func(val):pass)|
-|void|addCustomChoiceOption(modName:String,optionMenuName:String,page:String, optionInternal:String,choices:Dictionary, defaultChoice:String,extraActivationCallable:Callable=func(val):pass|
-|void|addCustomChoiceOptionDirectToMenu(modName:String,optionMenuName:String,page:String, optionInternal:String,choices:Dictionary, defaultChoice:String,extraActivationCallable:Callable=func(val):pass)|
-|bool|isTitle(node:Node)|
-|bool|isMain(node:Node)|
-|bool|isShop(node:Node)|
-|Window|addGameWindow(name:String,rad:int,size:Vector2,parent:Node,camera:bool=true,onTop:bool=true)|
-|Dictionary|addTitleWindow(name:StringName,pos:Vector2i,buttonArgs={"has"=false,"name"="button"})|
+|void|addEnemyToPool(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), _weigth:[float](https://docs.godotengine.org/en/stable/classes/class_float.html))|
+|void|resetModEnemies(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html))|
+|void|addBossToPool(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), possibility:[float](https://docs.godotengine.org/en/stable/classes/class_float.html) = 1.0, amount:int = 1)|
+|void|addBossToQueue(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), pos:int)|
+|void|resetModBosses(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html))|
+|void|resetModBossQueue(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html))|
+|void|addUpgradesToPool(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), upgrades:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html))|
+|void|addDirectUpgradesToPool(upgrades:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), shop:[Window](https://docs.godotengine.org/en/stable/classes/class_window.html))|
+|void|resetModUpgrades(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html))|
+|void|addCustomCursor(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), _center:Vector2 = Vector2(100,100)|
+|void|addCustomToggleOption(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),startsEnabled:bool=false, extraActivationCallable:Callable=func(val):pass)|
+|void|addCustomToggleOptionDirectToMenu(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),startsEnabled:bool=false, extraActivationCallable:Callable=func(val):pass)|
+|void|addCustomSliderOption(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),sliderSettings:Vector4= Vector4(0,50,25,1), extraActivationCallable:Callable=func(val):pass)|
+|void|addCustomSliderOptionDirectToMenu(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),sliderSettings:Vector4 = Vector4(0,50,25,1), extraActivationCallable:Callable=func(val):pass)|
+|void|addCustomChoiceOption(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),choices:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), defaultChoice:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),extraActivationCallable:Callable=func(val):pass|
+|void|addCustomChoiceOptionDirectToMenu(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),choices:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), defaultChoice:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),extraActivationCallable:Callable=func(val):pass)|
+|bool|isTitle(node:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html))|
+|bool|isMain(node:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html))|
+|bool|isShop(node:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html))|
+|[Window](https://docs.godotengine.org/en/stable/classes/class_window.html)|addGameWindow(name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),rad:int,size:Vector2,parent:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html),camera:bool=true,onTop:bool=true)|
+|[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)|addTitleWindow(name:StringName,pos:Vector2i,buttonArgs={"has"=false,"name"="button"})|
 ## Signals
 |Args|Name|
 |---|---|
-|Node|onTitle|
-|Node|onMain|
-|Node|onShop|
-|Node|onOptions|
-|Node|enemySpawned|
-|Node|bossSpawned|
-|Node|coinSpawned|
-|Node|enemyDied|
-|Node|bossDied|
+|[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|onTitle|
+|[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|onMain|
+|[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|onShop|
+|[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|onOptions|
+|[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|enemySpawned|
+|[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|bossSpawned|
+|[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|coinSpawned|
+|[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|enemyDied|
+|[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|bossDied|
 
 # Properties description
 
@@ -74,3 +74,39 @@ Holds the modded boss queue data
 ## [Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) customEnemies
 Holds the various modded enemies data
 > To-Do Dictionary structure
+
+***
+
+## [Window](https://docs.godotengine.org/en/stable/classes/class_window.html) optionPage
+Stores the option window
+
+***
+
+### [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) gameScene
+Stores the main scene
+
+***
+
+# Methods description
+
+### *void* addEnemyToPool(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), name: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), _weigth: [float](https://docs.godotengine.org/en/stable/classes/class_float.html))
+Adds custom enemy from the pool of enemies that can be spawned in game, should be called in ready/postReady
+
+Takes as input 3 arguments:
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modName: The name of your mod
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) name: The internal name of your enemy
+- [float](https://docs.godotengine.org/en/stable/classes/class_float.html) _weigth: the possibility of it spawning (between 0.0-1.0)
+```gdscript
+modUtils.addEnemyToPool("yourmod", "shooter",0.8)
+```
+
+***
+
+### *void* resetModEnemies(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html))
+Removes all enemies from a certain mod from being added in the game enemy pool
+
+Takes as input 1 argument:
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modName: The name of your mod
+```gdscript
+modUtils.resetModEnemies("yourmod")
+```
