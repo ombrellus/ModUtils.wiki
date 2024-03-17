@@ -207,6 +207,7 @@ modUtils.addUpgradesToPool("yourmod",data)
 
 ### *void* addDirectUpgradesToPool(upgrades:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), shop:[Window](https://docs.godotengine.org/en/stable/classes/class_window.html))
 > Deprecated
+
 Adds your custom upgrades to the upgrades pool directly, needs to be called when the shop loads
 
 Takes as input 2 argument:
