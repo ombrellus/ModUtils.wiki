@@ -382,7 +382,10 @@ print("touched"))
 Adds a custom tab into the option menu, should be called in ready/postReady
 
 takes as input 1 argument:
--[String](https://docs.godotengine.org/en/stable/classes/class_string.html) name: The name of the tab
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) name: The name of the tab
+```gdscript
+modUtils.addCustomOptionTab("test")
+```
 
 ***
 
