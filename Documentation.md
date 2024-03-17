@@ -8,6 +8,7 @@
 |[Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)|customBossQueue|
 |[Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)|customEnemies|
 |[Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)|customCharacters|
+|[String[]](https://docs.godotengine.org/en/stable/classes/class_string.html)|customTabs|
 |[Window](https://docs.godotengine.org/en/stable/classes/class_window.html)|optionPage|
 |[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|gameScene|
 ## Functions
@@ -30,6 +31,7 @@
 |void|addCustomSliderOptionDirectToMenu(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),sliderSettings:[Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html) = [Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html)(0,50,25,1), extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)|
 |void|addCustomChoiceOption(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),choices:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), defaultChoice:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass|
 |void|addCustomChoiceOptionDirectToMenu(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),choices:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), defaultChoice:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)|
+|void|addCustomOptionTab(name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html))|
 |[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)|isTitle(node:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html))|
 |[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)|isMain(node:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html))|
 |[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)|isShop(node:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html))|
@@ -91,6 +93,10 @@ Holds the various modded enemies data
 ## [Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) customCharacters
 Holds the various modded characters data
 > To-Do Dictionary structure
+
+***
+## [String[]](https://docs.godotengine.org/en/stable/classes/class_string.html) customTabs
+Holds the various custom tabs' names 
 
 ***
 
@@ -369,6 +375,14 @@ Takes as input 7 argument:
 modUtils.addCustomChoiceOptionDirectToMenu("yourmod","Choice Test option","general","choiceTestOption",{"worst"="Worst :(" ,"default" = "Default","cool" = "So cool"},"default",func(val): 
 print("touched"))
 ```
+
+***
+
+## **void** addCustomOptionTab(name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html))
+Adds a custom tab into the option menu, should be called in ready/postReady
+
+takes as input 1 argument:
+-[String](https://docs.godotengine.org/en/stable/classes/class_string.html) name: The name of the tab
 
 ***
 
