@@ -12,7 +12,7 @@ After doing what is stated above, follow the set-up guide to get your mod up and
 
 Set up guide: https://github.com/ombrellus/ModUtils/wiki/Set-up-guide
 
-GameBanana guide: https://gamebanana.com/tuts/17300
+Documentation: https://github.com/ombrellus/ModUtils/wiki/Documentation
 
 ## Features
 This is a multifunction content mod library for WindowKill, that allows modders to easily:
