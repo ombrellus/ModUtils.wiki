@@ -105,14 +105,14 @@ Stores the option window
 
 ***
 
-### [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) gameScene
+## [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) gameScene
 Stores the main scene
 
 ***
 
 # Methods description
 
-### *void* addEnemyToPool(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), name: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), _weigth: [float](https://docs.godotengine.org/en/stable/classes/class_float.html))
+## *void* addEnemyToPool(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), name: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), _weigth: [float](https://docs.godotengine.org/en/stable/classes/class_float.html))
 Adds custom enemy from the pool of enemies that can be spawned in game, should be called in ready/postReady
 
 Loads 2 files:
@@ -130,7 +130,7 @@ modUtils.addEnemyToPool("yourmod", "shooter",0.8)
 
 ***
 
-### *void* resetModEnemies(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html))
+## *void* resetModEnemies(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html))
 Removes all enemies from a certain mod from being added in the game enemy pool
 
 Takes as input 1 argument:
@@ -141,7 +141,7 @@ modUtils.resetModEnemies("yourmod")
 
 ***
 
-### *void* addBossToPool(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), possibility:[float](https://docs.godotengine.org/en/stable/classes/class_float.html) = 1.0, amount:[int](https://docs.godotengine.org/en/stable/classes/class_int.html) = 1)
+## *void* addBossToPool(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), possibility:[float](https://docs.godotengine.org/en/stable/classes/class_float.html) = 1.0, amount:[int](https://docs.godotengine.org/en/stable/classes/class_int.html) = 1)
 Adds your custom boss to the possible boss pool after the boss queue gets shuffled, should be called in ready/postReady
 
 Loads 1 file:
@@ -159,7 +159,7 @@ modUtils.addBossToPool("yourmod","the_boss",0.7,2)
 
 ***
 
-### *void* addBossToQueue(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), pos:[int](https://docs.godotengine.org/en/stable/classes/class_int.html))
+## *void* addBossToQueue(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), pos:[int](https://docs.godotengine.org/en/stable/classes/class_int.html))
 Adds your custom boss to the boss pool in a certain position, should be called in ready/postReady
 
 Loads 1 file:
@@ -176,7 +176,7 @@ modUtils.addBossToQueue("yourmod","the_boss",3)
 
 ***
 
-### *void* resetModBosses(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html))
+## *void* resetModBosses(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html))
 Removes all Bosses from a certain mod from being added in the shuffled boss queue
 
 Takes as input 1 argument:
@@ -187,7 +187,7 @@ modUtils.resetModBosses("yourmod")
 
 ***
 
-### *void* resetModBossQueue(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html))
+## *void* resetModBossQueue(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html))
 Removes all Bosses from a certain mod from being added in the boss queue
 
 Takes as input 1 argument:
@@ -198,7 +198,7 @@ modUtils.resetModBossQueue("yourmod")
 
 ***
 
-### *void* addUpgradesToPool(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), upgrades:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html))
+## *void* addUpgradesToPool(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), upgrades:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html))
 Adds your custom upgrades to the upgrades pool, should be called in ready/postReady
 
 Takes as input 2 argument:
@@ -211,7 +211,7 @@ modUtils.addUpgradesToPool("yourmod",data)
 
 ***
 
-### *void* addDirectUpgradesToPool(upgrades:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), shop:[Window](https://docs.godotengine.org/en/stable/classes/class_window.html))
+## *void* addDirectUpgradesToPool(upgrades:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), shop:[Window](https://docs.godotengine.org/en/stable/classes/class_window.html))
 > Deprecated
 
 Adds your custom upgrades to the upgrades pool directly, needs to be called when the shop loads
@@ -226,7 +226,7 @@ modUtils.addDirectUpgradesToPool(data,Global.shop)
 
 ***
 
-### *void* resetModUpgrades(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html))
+## *void* resetModUpgrades(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html))
 Removes all upgrades of a certain mod from being added in the shop pool
 
 Takes as input 1 argument:
@@ -237,7 +237,7 @@ modUtils.resetModUpgrades("yourmod")
 
 ***
 
-### *void* addCustomCharacter(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),data:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html),ability:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html))
+## *void* addCustomCharacter(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),data:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html),ability:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html))
 Adds your custom character into the character selection menu, should be called in ready/postReady
 
 Loads 4 files:
@@ -257,7 +257,7 @@ modUtils.AddCustomCharacter("yourmod",myCharacter,charAbility)
 
 ***
 
-### *void* addCustomCursor(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), _center:[Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) = [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html)(100,100))
+## *void* addCustomCursor(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), _center:[Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) = [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html)(100,100))
 Adds your custom cursor into the custom cursor menu, should be called in ready/postReady
 
 Loads 1 files:
@@ -274,7 +274,7 @@ modUtils.AddCustomCursor("yourmod","cursor_name",Vector2(50,50))
 
 ***
 
-### *void* addCustomToggleOption(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),startsEnabled:[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)=false, extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)
+## *void* addCustomToggleOption(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),startsEnabled:[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)=false, extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)
 Adds a custom toggle option into the desired option page, the value it changes will be automatically saved and can be accessed from Global.options[option name], should be called in ready/postReady
 
 Takes as input 6 argument:
@@ -291,7 +291,7 @@ print("touched"))
 
 ***
 
-### *void* addCustomToggleOptionDirectToMenu(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),startsEnabled:[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)=false, extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)
+## *void* addCustomToggleOptionDirectToMenu(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),startsEnabled:[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)=false, extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)
 Adds a custom toggle option into the desired option page directly, the value it changes will be automatically saved and can be accessed from Global.options[option name], should be called when option window is loaded
 
 Takes as input 6 argument:
@@ -308,7 +308,7 @@ print("touched"))
 
 ***
 
-### *void* addCustomSliderOption(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),sliderSettings:[Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html)= [Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html)(0,50,25,1), extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)
+## *void* addCustomSliderOption(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),sliderSettings:[Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html)= [Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html)(0,50,25,1), extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)
 Adds a custom slider option into the desired option page, the value it changes will be automatically saved and can be accessed from Global.options[option name], should be called in ready/postReady
 
 Takes as input 6 argument:
@@ -325,7 +325,7 @@ print("touched"))
 
 ***
 
-### *void* addCustomSliderOptionDirectToMenu(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),sliderSettings:[Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html)= [Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html)(0,50,25,1), extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)
+## *void* addCustomSliderOptionDirectToMenu(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),sliderSettings:[Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html)= [Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html)(0,50,25,1), extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)
 Adds a custom slider option into the desired option page directly, the value it changes will be automatically saved and can be accessed from Global.options[option name], should be called when option window is loaded
 
 Takes as input 6 argument:
@@ -342,7 +342,7 @@ print("touched"))
 
 ***
 
-### *void* addCustomChoiceOption(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),choices:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), defaultChoice:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)
+## *void* addCustomChoiceOption(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),choices:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), defaultChoice:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)
 Adds a custom choice option into the desired option page, the value it changes will be automatically saved and can be accessed from Global.options[option name], should be called in ready/postReady
 
 Takes as input 7 argument:
@@ -360,7 +360,7 @@ print("touched"))
 
 ***
 
-### *void* addCustomChoiceOptionDirectToMenu(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),choices:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), defaultChoice:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)
+## *void* addCustomChoiceOptionDirectToMenu(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),choices:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), defaultChoice:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)
 Adds a custom choice option into the desired option page directly, the value it changes will be automatically saved and can be accessed from Global.options[option name], should be called when option window is loaded
 
 Takes as input 7 argument:
@@ -386,7 +386,7 @@ takes as input 1 argument:
 
 ***
 
-### *[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)* isTitle(node:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html))
+## *[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)* isTitle(node:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html))
 Checks if a node is the title, returns bool
 
 Takes as input 1 argument:
@@ -397,7 +397,7 @@ modUtils.isTitle(node)
 
 ***
 
-### *[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)* isMain(node:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html))
+## *[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)* isMain(node:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html))
 Checks if a node is the game scene (main), returns bool
 
 Takes as input 1 argument:
@@ -408,7 +408,7 @@ modUtils.isMain(node)
 
 ***
 
-### *[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)* isShop(node:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html))
+## *[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)* isShop(node:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html))
 Checks if a node is the shop, returns bool
 
 Takes as input 1 argument:
@@ -419,7 +419,7 @@ modUtils.isShop(node)
 
 ***
 
-### *[Window](https://docs.godotengine.org/en/stable/classes/class_window.html)* addGameWindow(name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),rad:[int](https://docs.godotengine.org/en/stable/classes/class_int.html),size:[Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html),parent:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html) = Global.gameArea,camera:[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)=true,onTop:[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)=true)
+## *[Window](https://docs.godotengine.org/en/stable/classes/class_window.html)* addGameWindow(name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),rad:[int](https://docs.godotengine.org/en/stable/classes/class_int.html),size:[Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html),parent:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html) = Global.gameArea,camera:[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)=true,onTop:[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)=true)
 Creates a game window, can only be called if in the main scene,returns said window
 
 Takes as input 6 argument:
@@ -435,7 +435,7 @@ modUtils.addGameWindow("debug",100,Vector2(300,300))
 
 ***
 
-### *[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)* addTitleWindow(name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),pos:[Vector2i](https://docs.godotengine.org/en/stable/classes/class_vector2i.html),buttonArgs={"has"=false,"name"="button"})
+## *[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)* addTitleWindow(name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),pos:[Vector2i](https://docs.godotengine.org/en/stable/classes/class_vector2i.html),buttonArgs={"has"=false,"name"="button"})
 Creates a title window, can only be called if in the title scene, returns a [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) with the structure {"window" = The window object, "button"= The button object}
 
 Takes as input 3 argument:
