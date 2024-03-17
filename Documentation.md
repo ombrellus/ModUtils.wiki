@@ -33,8 +33,8 @@
 |[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)|isTitle(node:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html))|
 |[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)|isMain(node:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html))|
 |[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)|isShop(node:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html))|
-|[Window](https://docs.godotengine.org/en/stable/classes/class_window.html)|addGameWindow(name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),rad:[int](https://docs.godotengine.org/en/stable/classes/class_int.html),size:Vector2,parent:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html),camera:[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)=true,onTop:[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)=true)|
-|[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)|addTitleWindow(name:StringName,pos:Vector2i,buttonArgs={"has"=false,"name"="button"})|
+|[Window](https://docs.godotengine.org/en/stable/classes/class_window.html)|addGameWindow(name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),rad:[int](https://docs.godotengine.org/en/stable/classes/class_int.html),size:[Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html),parent:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html),camera:[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)=true,onTop:[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)=true)|
+|[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)|addTitleWindow(name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),pos:[Vector2i](https://docs.godotengine.org/en/stable/classes/class_vector2i.html),buttonArgs={"has"=false,"name"="button"})|
 ## Signals
 |Args|Name|
 |---|---|
@@ -401,6 +401,36 @@ Takes as input 1 argument:
 - [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) node: The node
 ```gdscript
 modUtils.isShop(node)
+```
+
+***
+
+### *[Window](https://docs.godotengine.org/en/stable/classes/class_window.html)* addGameWindow(name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),rad:[int](https://docs.godotengine.org/en/stable/classes/class_int.html),size:[Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html),parent:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html) = Global.gameArea,camera:[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)=true,onTop:[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)=true)
+Creates a game window, returns said window
+
+Takes as input 6 argument:
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) name: The name of the window
+- [int](https://docs.godotengine.org/en/stable/classes/class_int.html) rad: Possible spawning radius
+- [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) size: The size of the window
+- [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) parent: The parent of the window
+- [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) camera: Has a camera
+- [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) onTop: Is on top
+```gdscript
+modUtils.addGameWindow("debug",100,Vector2(300,300))
+```
+
+***
+
+### *[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)* addTitleWindow(name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),pos:[Vector2i](https://docs.godotengine.org/en/stable/classes/class_vector2i.html),buttonArgs={"has"=false,"name"="button"})
+Creates a title window, returns a [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) with the structure {"window" = The window object, "button"= The button object}
+
+Takes as input 3 argument:
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) name: The name of the window
+- [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) pos: The position of the window
+- [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) buttonArgs: Dictionary with structure {"has"= if true, create button, "name" = name of the button}
+
+```gdscript
+modUtils.addTitleWindow("debug",Vector2(100,200),{"has"=true,"name"="test"})
 ```
 
 ***
