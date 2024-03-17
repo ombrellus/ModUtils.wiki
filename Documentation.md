@@ -26,8 +26,8 @@
 |void|addCustomCursor(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), _center:[Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) = [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html)(100,100))|
 |void|addCustomToggleOption(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),startsEnabled:[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)=false, extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)|
 |void|addCustomToggleOptionDirectToMenu(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),startsEnabled:[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)=false, extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)|
-|void|addCustomSliderOption(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),sliderSettings:[Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html)= Vector4(0,50,25,1), extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)|
-|void|addCustomSliderOptionDirectToMenu(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),sliderSettings:[Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html) = Vector4(0,50,25,1), extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)|
+|void|addCustomSliderOption(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),sliderSettings:[Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html)= [Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html)(0,50,25,1), extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)|
+|void|addCustomSliderOptionDirectToMenu(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),sliderSettings:[Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html) = [Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html)(0,50,25,1), extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)|
 |void|addCustomChoiceOption(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),choices:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), defaultChoice:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass|
 |void|addCustomChoiceOptionDirectToMenu(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),choices:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), defaultChoice:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)|
 |[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)|isTitle(node:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html))|
@@ -302,7 +302,7 @@ print("touched"))
 
 ***
 
-### *void* addCustomSliderOption(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),sliderSettings:[Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html)= Vector4(0,50,25,1), extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)
+### *void* addCustomSliderOption(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),sliderSettings:[Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html)= [Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html)(0,50,25,1), extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)
 Adds a custom slider option into the desired option page, the value it changes will be automatically saved and can be accessed from Global.options[option name], should be called in ready/postReady
 
 Takes as input 6 argument:
@@ -319,7 +319,7 @@ print("touched"))
 
 ***
 
-### *void* addCustomSliderOptionDirectToMenu(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),sliderSettings:[Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html)= Vector4(0,50,25,1), extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)
+### *void* addCustomSliderOptionDirectToMenu(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),sliderSettings:[Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html)= [Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html)(0,50,25,1), extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)
 Adds a custom slider option into the desired option page directly, the value it changes will be automatically saved and can be accessed from Global.options[option name], should be called when option window is loaded
 
 Takes as input 6 argument:
@@ -332,6 +332,75 @@ Takes as input 6 argument:
 ```gdscript
 modUtils.addCustomSliderOptionDirectToMenu("yourmod","Test option","general","testOption",Vector4(0,80,40,1),func(val):
 print("touched"))
+```
+
+***
+
+### *void* addCustomChoiceOption(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),choices:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), defaultChoice:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)
+Adds a custom choice option into the desired option page, the value it changes will be automatically saved and can be accessed from Global.options[option name], should be called in ready/postReady
+
+Takes as input 7 argument:
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modName: The name of your mod
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) optionMenuName: The visual name of your option
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) optionInternal: The internal name of your option
+- [String](https://docs.godotengine.org/en/stable/classes/class_vector2.html) page: The page the options should be in
+- [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) choices: The list of possible choices ("internal name" = "Visible name")
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) defaultChoice: The default choice
+- [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html) extraActivationCallable: The callable that gets executed when the option is updated
+```gdscript
+modUtils.addCustomChoiceOption("yourmod","Choice Test option","general","choiceTestOption",{"worst"="Worst :(" ,"default" = "Default","cool" = "So cool"},"default",func(val): 
+print("touched"))
+```
+
+***
+
+### *void* addCustomChoiceOptionDirectToMenu(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),choices:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), defaultChoice:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)
+Adds a custom choice option into the desired option page directly, the value it changes will be automatically saved and can be accessed from Global.options[option name], should be called when option window is loaded
+
+Takes as input 7 argument:
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modName: The name of your mod
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) optionMenuName: The visual name of your option
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) optionInternal: The internal name of your option
+- [String](https://docs.godotengine.org/en/stable/classes/class_vector2.html) page: The page the options should be in
+- [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) choices: The list of possible choices ("internal name" = "Visible name")
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) defaultChoice: The default choice
+- [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html) extraActivationCallable: The callable that gets executed when the option is updated
+```gdscript
+modUtils.addCustomChoiceOptionDirectToMenu("yourmod","Choice Test option","general","choiceTestOption",{"worst"="Worst :(" ,"default" = "Default","cool" = "So cool"},"default",func(val): 
+print("touched"))
+```
+
+***
+
+### *[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)* isTitle(node:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html))
+Checks if a node is the title, returns bool
+
+Takes as input 1 argument:
+- [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) node: The node
+```gdscript
+modUtils.isTitle(node)
+```
+
+***
+
+### *[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)* isMain(node:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html))
+Checks if a node is the game scene (main), returns bool
+
+Takes as input 1 argument:
+- [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) node: The node
+```gdscript
+modUtils.isMain(node)
+```
+
+***
+
+### *[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)* isShop(node:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html))
+Checks if a node is the shop, returns bool
+
+Takes as input 1 argument:
+- [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) node: The node
+```gdscript
+modUtils.isShop(node)
 ```
 
 ***
