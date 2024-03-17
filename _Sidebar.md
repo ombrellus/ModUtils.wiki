@@ -1,3 +1,5 @@
 [Home](https://github.com/ombrellus/ModUtils/wiki)
 
 [Set-up](https://github.com/ombrellus/ModUtils/wiki/Set-up-guide)
+
+[Documentation](https://github.com/ombrellus/ModUtils/wiki/Documentation)
