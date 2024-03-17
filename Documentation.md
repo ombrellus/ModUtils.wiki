@@ -13,8 +13,8 @@
 |---|---|
 |void|addEnemyToPool(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), _weigth:[float](https://docs.godotengine.org/en/stable/classes/class_float.html))|
 |void|resetModEnemies(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html))|
-|void|addBossToPool(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), possibility:[float](https://docs.godotengine.org/en/stable/classes/class_float.html) = 1.0, amount:int = 1)|
-|void|addBossToQueue(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), pos:int)|
+|void|addBossToPool(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), possibility:[float](https://docs.godotengine.org/en/stable/classes/class_float.html) = 1.0, amount:[int](https://docs.godotengine.org/en/stable/classes/class_int.html) = 1)|
+|void|addBossToQueue(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), pos:[int](https://docs.godotengine.org/en/stable/classes/class_int.html))|
 |void|resetModBosses(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html))|
 |void|resetModBossQueue(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html))|
 |void|addUpgradesToPool(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), upgrades:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html))|
@@ -30,7 +30,7 @@
 |bool|isTitle(node:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html))|
 |bool|isMain(node:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html))|
 |bool|isShop(node:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html))|
-|[Window](https://docs.godotengine.org/en/stable/classes/class_window.html)|addGameWindow(name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),rad:int,size:Vector2,parent:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html),camera:bool=true,onTop:bool=true)|
+|[Window](https://docs.godotengine.org/en/stable/classes/class_window.html)|addGameWindow(name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),rad:[int](https://docs.godotengine.org/en/stable/classes/class_int.html),size:Vector2,parent:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html),camera:bool=true,onTop:bool=true)|
 |[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)|addTitleWindow(name:StringName,pos:Vector2i,buttonArgs={"has"=false,"name"="button"})|
 ## Signals
 |Args|Name|
@@ -42,8 +42,10 @@
 |[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|enemySpawned|
 |[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|bossSpawned|
 |[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|coinSpawned|
+|[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|tokenSpawned|
 |[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|enemyDied|
 |[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|bossDied|
+|PackedScene[]|bossQueueUpdated|
 
 # Properties description
 
@@ -113,4 +115,39 @@ Takes as input 1 argument:
 - [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modName: The name of your mod
 ```gdscript
 modUtils.resetModEnemies("yourmod")
+```
+
+***
+
+### *void* addBossToPool(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), possibility:[float](https://docs.godotengine.org/en/stable/classes/class_float.html) = 1.0, amount:[int](https://docs.godotengine.org/en/stable/classes/class_int.html) = 1)
+Adds your custom boss to the possible boss pool after the boss queue gets shuffled, should be called in ready/postReady
+
+Loads 1 file:
+- Modres/Modname/Bosses/Bossname/**Bossname.scn**: Boss scene
+
+Takes as input 4 argument:
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modName: The name of your mod
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) name: The name of your boss
+- [float](https://docs.godotengine.org/en/stable/classes/class_float.html) possibility: The chance of your boss to be added in the shuffled queue (0.0-1.0)
+- [int](https://docs.godotengine.org/en/stable/classes/class_int.html) amount: How many times your boss appears in the shuffled boss queue
+
+```gdscript
+modUtils.addBossToPool("yourmod","the_boss",0.7,2)
+```
+
+***
+
+### *void* addBossToQueue(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), pos:[int](https://docs.godotengine.org/en/stable/classes/class_int.html))
+Adds your custom boss to the boss pool in a certain position, should be called in ready/postReady
+
+Loads 1 file:
+- Modres/Modname/Bosses/Bossname/**Bossname.scn**: Boss scene
+
+Takes as input 3 argument:
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modName: The name of your mod
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) name: The name of your boss
+- [int](https://docs.godotengine.org/en/stable/classes/class_int.html) pos: The position in the queue
+
+```gdscript
+modUtils.addBossToQueue("yourmod","the_boss",3)
 ```
