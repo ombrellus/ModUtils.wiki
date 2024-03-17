@@ -92,5 +92,8 @@ res://modres/yourmod
 
 In the ready function we will check if ModUtils was loaded before this mod, if not, we will see when it's loaded, and after we find the mod, we save it as modUtils for later use, and call the function postReady to run the rest of the ready code
 
+### Documentation
+https://github.com/ombrellus/ModUtils/wiki/Documentation
+
 ### Guides on how to make various elements
  ~To-do~
