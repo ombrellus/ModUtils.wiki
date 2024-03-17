@@ -406,7 +406,7 @@ modUtils.isShop(node)
 ***
 
 ### *[Window](https://docs.godotengine.org/en/stable/classes/class_window.html)* addGameWindow(name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),rad:[int](https://docs.godotengine.org/en/stable/classes/class_int.html),size:[Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html),parent:[Node](https://docs.godotengine.org/en/stable/classes/class_node.html) = Global.gameArea,camera:[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)=true,onTop:[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)=true)
-Creates a game window, returns said window
+Creates a game window, can only be called if in the main scene,returns said window
 
 Takes as input 6 argument:
 - [String](https://docs.godotengine.org/en/stable/classes/class_string.html) name: The name of the window
@@ -422,7 +422,7 @@ modUtils.addGameWindow("debug",100,Vector2(300,300))
 ***
 
 ### *[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)* addTitleWindow(name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),pos:[Vector2i](https://docs.godotengine.org/en/stable/classes/class_vector2i.html),buttonArgs={"has"=false,"name"="button"})
-Creates a title window, returns a [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) with the structure {"window" = The window object, "button"= The button object}
+Creates a title window, can only be called if in the title scene, returns a [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) with the structure {"window" = The window object, "button"= The button object}
 
 Takes as input 3 argument:
 - [String](https://docs.godotengine.org/en/stable/classes/class_string.html) name: The name of the window
