@@ -8,6 +8,7 @@
 |[Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)|customBossQueue|
 |[Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)|customEnemies|
 |[Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)|customCharacters|
+|[Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)|customGamemodes|
 |[String[]](https://docs.godotengine.org/en/stable/classes/class_string.html)|customTabs|
 |[Window](https://docs.godotengine.org/en/stable/classes/class_window.html)|optionPage|
 |[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|gameScene|
@@ -44,12 +45,15 @@
 |[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|onMain|
 |[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|onShop|
 |[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|onOptions|
+|void|onEscape|
 |[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|enemySpawned|
 |[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|bossSpawned|
 |[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|coinSpawned|
 |[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|tokenSpawned|
 |[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|enemyDied|
 |[Node](https://docs.godotengine.org/en/stable/classes/class_node.html)|bossDied|
+|[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)|itemBought|
+|[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)|upgradeBought|
 |PackedScene[]|bossQueueUpdated|
 
 # Properties description
@@ -300,6 +304,7 @@ Takes as input 6 argument:
 - [String](https://docs.godotengine.org/en/stable/classes/class_string.html) optionInternal: The internal name of your option
 - [String](https://docs.godotengine.org/en/stable/classes/class_vector2.html) page: The page the options should be in
 - [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) startsEnabled: pretty self explanatory
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) tip: The option tooltip, leave it as "." to show the mod internal name
 - [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html) extraActivationCallable: The callable that gets executed when the option is updated
 ```gdscript
 modUtils.addCustomToggleOptionDirectToMenu("yourmod","Test option","general","testOption",true,func(val):
@@ -317,6 +322,7 @@ Takes as input 6 argument:
 - [String](https://docs.godotengine.org/en/stable/classes/class_string.html) optionInternal: The internal name of your option
 - [String](https://docs.godotengine.org/en/stable/classes/class_vector2.html) page: The page the options should be in
 - [Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html) sliderSettings: The settings of the slider (x = min value, y = max value, z = default value, w = step)
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) tip: The option tooltip, leave it as "." to show the mod internal name
 - [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html) extraActivationCallable: The callable that gets executed when the option is updated
 ```gdscript
 modUtils.addCustomSliderOption("yourmod","Test option","general","testOption",Vector4(0,80,40,1),func(val):
@@ -334,6 +340,7 @@ Takes as input 6 argument:
 - [String](https://docs.godotengine.org/en/stable/classes/class_string.html) optionInternal: The internal name of your option
 - [String](https://docs.godotengine.org/en/stable/classes/class_vector2.html) page: The page the options should be in
 - [Vector4](https://docs.godotengine.org/en/stable/classes/class_vector4.html) sliderSettings: The settings of the slider (x = min value, y = max value, z = default value, w = step)
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) tip: The option tooltip, leave it as "." to show the mod internal name
 - [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html) extraActivationCallable: The callable that gets executed when the option is updated
 ```gdscript
 modUtils.addCustomSliderOptionDirectToMenu("yourmod","Test option","general","testOption",Vector4(0,80,40,1),func(val):
@@ -342,7 +349,7 @@ print("touched"))
 
 ***
 
-## *void* addCustomChoiceOption(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),choices:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), defaultChoice:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)
+## *void* addCustomChoiceOption(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html),page: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal: [String](https://docs.godotengine.org/en/stable/classes/class_string.html),choices: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), defaultChoice: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), tip: [String](https://docs.godotengine.org/en/stable/classes/class_string.html),extraActivationCallable: [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)
 Adds a custom choice option into the desired option page, the value it changes will be automatically saved and can be accessed from Global.options[option name], should be called in ready/postReady
 
 Takes as input 7 argument:
@@ -352,15 +359,16 @@ Takes as input 7 argument:
 - [String](https://docs.godotengine.org/en/stable/classes/class_vector2.html) page: The page the options should be in
 - [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) choices: The list of possible choices ("internal name" = "Visible name")
 - [String](https://docs.godotengine.org/en/stable/classes/class_string.html) defaultChoice: The default choice
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) tip: The option tooltip, leave it as "." to show the mod internal name
 - [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html) extraActivationCallable: The callable that gets executed when the option is updated
 ```gdscript
-modUtils.addCustomChoiceOption("yourmod","Choice Test option","general","choiceTestOption",{"worst"="Worst :(" ,"default" = "Default","cool" = "So cool"},"default",func(val): 
+modUtils.addCustomChoiceOption("yourmod","Choice Test option","general","choiceTestOption",{"worst"="Worst :(" ,"default" = "Default","cool" = "So cool"},"default","tooltip",func(val): 
 print("touched"))
 ```
 
 ***
 
-## *void* addCustomChoiceOptionDirectToMenu(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),page:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),choices:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), defaultChoice:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),extraActivationCallable:[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)
+## *void* addCustomChoiceOptionDirectToMenu(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html),optionMenuName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html),page: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), optionInternal: [String](https://docs.godotengine.org/en/stable/classes/class_string.html),choices: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), defaultChoice: [String](https://docs.godotengine.org/en/stable/classes/class_string.html),tip: [String](https://docs.godotengine.org/en/stable/classes/class_string.html),extraActivationCallable: [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)=func(val):pass)
 Adds a custom choice option into the desired option page directly, the value it changes will be automatically saved and can be accessed from Global.options[option name], should be called when option window is loaded
 
 Takes as input 7 argument:
@@ -370,9 +378,10 @@ Takes as input 7 argument:
 - [String](https://docs.godotengine.org/en/stable/classes/class_vector2.html) page: The page the options should be in
 - [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) choices: The list of possible choices ("internal name" = "Visible name")
 - [String](https://docs.godotengine.org/en/stable/classes/class_string.html) defaultChoice: The default choice
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) tip: The option tooltip, leave it as "." to show the mod internal name
 - [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html) extraActivationCallable: The callable that gets executed when the option is updated
 ```gdscript
-modUtils.addCustomChoiceOptionDirectToMenu("yourmod","Choice Test option","general","choiceTestOption",{"worst"="Worst :(" ,"default" = "Default","cool" = "So cool"},"default",func(val): 
+modUtils.addCustomChoiceOptionDirectToMenu("yourmod","Choice Test option","general","choiceTestOption",{"worst"="Worst :(" ,"default" = "Default","cool" = "So cool"},"default","tooltip",func(val): 
 print("touched"))
 ```
 
