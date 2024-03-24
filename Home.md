@@ -21,5 +21,6 @@ This is a multifunction content mod library for WindowKill, that allows modders 
 - Add custom upgrades
 - Add custom options
 - Add custom characters
+- Add custom gamemodes
 - Easily generating windows in game/title
 - Connect to various new signals
