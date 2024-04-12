@@ -3,3 +3,6 @@
 [Set-up](https://github.com/ombrellus/ModUtils/wiki/Set-up-guide)
 
 [Documentation](https://github.com/ombrellus/ModUtils/wiki/Documentation)
+
+* Guides
+  * [Custom enemy](https://github.com/ombrellus/ModUtils/wiki/Custom-enemy-guide)
