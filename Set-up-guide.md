@@ -39,4 +39,5 @@ pretty self explanatory idk it's the first time i do something like this
 
 Documentation: https://github.com/ombrellus/ModUtils/wiki/Documentation
 
-Other quides: #TO-DO
+Other guides:
+* [Custom enemy](https://github.com/ombrellus/ModUtils/wiki/Custom-enemy-guide)
