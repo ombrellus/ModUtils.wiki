@@ -115,7 +115,7 @@ Array entry structure:
 Adds your custom enemy to the CustomEnemies array
 Loads 2 files:
 
-- mods-unpacked/ModName/extensions/src/enemy/EnemyName/**Enemyname.scn**: Enemy scene
+- mods-unpacked/ModName/extensions/src/enemy/EnemyName/**Enemyname.tscn**: Enemy scene
 - mods-unpacked/ModName/extensions/src/enemy/EnemyName/**curve.tres**: Enemy spawn curve
 
 Takes as input 3 arguments:
@@ -135,7 +135,7 @@ Adds your custom enemy to the CustomEnemies array and adds it to the enemy pool 
 
 Loads 2 files:
 
-- mods-unpacked/ModName/extensions/src/enemy/EnemyName/**Enemyname.scn**: Enemy scene
+- mods-unpacked/ModName/extensions/src/enemy/EnemyName/**Enemyname.tscn**: Enemy scene
 - mods-unpacked/ModName/extensions/src/enemy/EnemyName/**curve.tres**: Enemy spawn curve
 
 Takes as input 3 arguments:
@@ -168,7 +168,7 @@ Adds your custom boss to the possible boss pool after the boss queue gets shuffl
 
 Loads 1 file:
 
-- mods-unpacked/ModName/extensions/src/enemy/Bossname/**Bossname.scn**: Boss scene
+- mods-unpacked/ModName/extensions/src/enemy/Bossname/**Bossname.tscn**: Boss scene
 
 Takes as input 4 argument:
 
@@ -241,7 +241,7 @@ Im cooking hold on
 
 Loads 4 files:
 
-- mods-unpacked/ModName/extensions/src/character/Charactername/**Charactername.scn**: Character behavior scene
+- mods-unpacked/ModName/extensions/src/character/Charactername/**Charactername.tscn**: Character behavior scene
 - mods-unpacked/ModName/extensions/src/character/Charactername/**curve.tres**: Character spawn curve
 - mods-unpacked/ModName/extensions/src/character/Charactername/**top**: Character top sprite
 - mods-unpacked/ModName/extensions/src/character/Charactername/**back**: Character back sprite
