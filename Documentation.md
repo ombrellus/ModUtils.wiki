@@ -12,8 +12,10 @@
 | *void*                                                                             | addItemsToPool(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), upgrades: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html))                                                                                                                                                                                                                                                                                                                                                                                                    |
 | *void*                                                                             | resetModItems(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html))                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | *void*                                                                             | AddCustomCharacter(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), charName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), data: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), ability: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html))                                                                                                                                                                                                                 |
+| *void*                                                                             | AddCustomGamemode(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), modeName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), modeIconPath: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), spawnEnemies: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) = true, spawnBosses: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) = true, timed: [float](https://docs.godotengine.org/en/stable/classes/class_float.html) = 0.0, extraReadyCall: [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html) = func(): pass ) |
 | [Window](https://docs.godotengine.org/en/stable/classes/class_window.html)         | addGameWindow(name: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), rad: [int](https://docs.godotengine.org/en/stable/classes/class_int.html),size: [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html), parent: [Node](https://docs.godotengine.org/en/stable/classes/class_node.html), camera: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)= true, z_index:  [int](https://docs.godotengine.org/en/stable/classes/class_int.html), no_drag: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)) |
 | [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) | addTitleWindow(name: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), pos: [Vector2i](https://docs.godotengine.org/en/stable/classes/class_vector2i.html), buttonArgs={"has"=false,"name"="button"})                                                                                                                                                                                                                                                                                                                                                                      |
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)             | checkCustomGamemode(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), modeName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html))                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 ## Proprieties
 
 | Type                                                                                 | Name              |
@@ -24,6 +26,7 @@
 | [Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) | customBossQueue   |
 | [Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) | customEnemies     |
 | [Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) | customCharacters  |
+| [Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) | customGamemodes   |
 ## Signals
 | Args                                                                   | Name             |
 | ---------------------------------------------------------------------- | ---------------- |
@@ -90,6 +93,7 @@ Holds the various modded enemies data
 
 ---
 
+
 ## [Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) customCharacters
 
 Holds the various modded characters data
@@ -106,6 +110,12 @@ Array entry structure:
 - [int](https://docs.godotengine.org/en/stable/classes/class_int.html) baseWealth: Starting wealth
 - [String](https://docs.godotengine.org/en/stable/classes/class_string.html) spritesExtension: Extension of your character top and back sprites
 - [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) unlocked: If false, the character won't be unlocked
+
+---
+
+## [Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) customGamemodes
+
+Holds the various modded gamemodes data
 
 ---
 # Methods description
@@ -257,6 +267,25 @@ AddCustomCharacter("yourmod",myCharacter,charAbility)
 ```
 
 ---
+## *void* addCustomGamemode(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), modeName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), modeIconPath: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), spawnEnemies: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) = true, spawnBosses: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) = true, timed: [float](https://docs.godotengine.org/en/stable/classes/class_float.html) = 0.0, extraReadyCall: [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html) = func(): pass )
+
+Adds a custom gamemodes in the new run menu
+
+Takes as input 7 arguments:
+
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modName: The name of your mod
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modeName: The name of your gamemode
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modeIconPath: The resource path of the background icon of the gamemode window
+- [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) spawnEnemies: If false, default enemy spawning will be disabled
+- [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) spawnBosses: If false, default boss spawning will be disabled
+- [float](https://docs.godotengine.org/en/stable/classes/class_float.html) timed: The run time lenght in minutes, if 0 it will be endless
+- [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html) extraReadyCall: Function called at the start of the run
+
+```gdscript
+modUtils.addCustomGamemode("yourmod","coolmode","res://mods-unpacked/yourname-modname/coolmode.svg",false,true,5.0,func():print("cool gamemode"))
+```
+
+---
 ## _[Window](https://docs.godotengine.org/en/stable/classes/class_window.html)_ *static* addGameWindow(name: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), spawnPos: [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html), size: [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html), parent: [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) = Global.gameArea, camera: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)= true, z_index:  [int](https://docs.godotengine.org/en/stable/classes/class_int.html), no_drag: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html))
 
 Creates a game window, can only be called if in the main scene,returns said window
@@ -275,6 +304,19 @@ Takes as input 6 argument:
 addGameWindow("debug",100,Vector2(300,300))
 ```
 
+---
+## [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) checkCustomGamemode(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), modeName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html))
+
+Returns true if the current gamemode is **modeName** from the mod **modName**
+
+Takes as input 2 arguments:
+
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modName: The name of your mod
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modeName: The name of your gamemode
+
+```gdscript
+checkCustomGamemode("yourmod","coolmode")
+```
 ---
 ## _[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)_ addTitleWindow(name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),pos:[Vector2i](https://docs.godotengine.org/en/stable/classes/class_vector2i.html),buttonArgs={"has"=false,"name"="button"})
 
