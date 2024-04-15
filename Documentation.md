@@ -45,7 +45,6 @@ Dictionary entry structure:
 
 - [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) action: If true, item is an action
 - [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html) actionTrigger: Called when action is triggered
-- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) internalName: Internal name of the item
 - [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html) name: Returns the name of the item
 - [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html) icon: Returns the icon of the item
 - [int](https://docs.godotengine.org/en/stable/classes/class_int.html) priceType: The type of price used, 0 coins, 1 tokens
