@@ -12,6 +12,8 @@
 | *void*                                                                             | addItemsToPool(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), upgrades: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html))                                                                                                                                                                                                                                                                                                                                                                                                    |
 | *void*                                                                             | resetModItems(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html))                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | *void*                                                                             | AddCustomCharacter(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), charName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), data: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), ability: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html))                                                                                                                                                                                                                 |
+| *void*                                                                             | addCharacterItemIcon(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), charName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), itemName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html) , iconPath: [String](https://docs.godotengine.org/en/stable/classes/class_string.html))                                                                                                                                                                                                                                                                                                            |
+| *void*                                                                             | addCharacterItemName(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), charName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), itemName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html) , newName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html))                                                                                                                                                                                                                                                                                                             |
 | *void*                                                                             | AddCustomGamemode(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), modeName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), modeIconPath: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), spawnEnemies: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) = true, spawnBosses: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) = true, timed: [float](https://docs.godotengine.org/en/stable/classes/class_float.html) = 0.0, extraReadyCall: [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html) = func(): pass ) |
 | [Window](https://docs.godotengine.org/en/stable/classes/class_window.html)         | addGameWindow(name: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), rad: [int](https://docs.godotengine.org/en/stable/classes/class_int.html),size: [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html), parent: [Node](https://docs.godotengine.org/en/stable/classes/class_node.html), camera: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)= true, z_index:  [int](https://docs.godotengine.org/en/stable/classes/class_int.html), no_drag: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)) |
 | [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) | addTitleWindow(name: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), pos: [Vector2i](https://docs.godotengine.org/en/stable/classes/class_vector2i.html), buttonArgs={"has"=false,"name"="button"})                                                                                                                                                                                                                                                                                                                                                                      |
@@ -265,6 +267,37 @@ Takes as input 3 argument:
 AddCustomCharacter("yourmod",myCharacter,charAbility)
 ```
 
+
+---
+## addCharacterItemIcon(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), charName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), itemName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), iconPath: [String](https://docs.godotengine.org/en/stable/classes/class_string.html))
+
+Changes an item icon when playing as a certain modded character.
+
+Takes as input 4 arguments:
+
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modName: The name of your mod
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) charName: The internal name of your character
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) itemName: The internal name of the item
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) iconPath: The resource path of the icon
+
+```gdscript
+AddCharacterItemIcon("yourmod","character name","item name","path.svg")
+```
+---
+## addCharacterItemName(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), charName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), itemName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), iconPath: [String](https://docs.godotengine.org/en/stable/classes/class_string.html))
+
+Changes an item name when playing as a certain modded character.
+
+Takes as input 4 arguments:
+
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modName: The name of your mod
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) charName: The internal name of your character
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) itemName: The internal name of the item
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) newName: The new item name
+
+```gdscript
+AddCharacterItemIcon("yourmod","character name","item name","cool name")
+```
 ---
 ## *void* addCustomGamemode(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), modeName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), modeIconPath: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), spawnEnemies: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) = true, spawnBosses: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) = true, timed: [float](https://docs.godotengine.org/en/stable/classes/class_float.html) = 0.0, extraReadyCall: [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html) = func(): pass )
 
