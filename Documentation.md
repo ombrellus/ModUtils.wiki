@@ -18,6 +18,7 @@
 | [Window](https://docs.godotengine.org/en/stable/classes/class_window.html)         | addGameWindow(name: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), rad: [int](https://docs.godotengine.org/en/stable/classes/class_int.html),size: [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html), parent: [Node](https://docs.godotengine.org/en/stable/classes/class_node.html), camera: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)= true, z_index:  [int](https://docs.godotengine.org/en/stable/classes/class_int.html), no_drag: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)) |
 | [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) | addTitleWindow(name: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), pos: [Vector2i](https://docs.godotengine.org/en/stable/classes/class_vector2i.html), buttonArgs={"has"=false,"name"="button"})                                                                                                                                                                                                                                                                                                                                                                      |
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)             | checkCustomGamemode(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), modeName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html))                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| [PackedScene[]](https://docs.godotengine.org/en/stable/classes/class_packedscene.html) | shuffleBosses()                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 ## Proprieties
 
 | Type                                                                                 | Name              |
@@ -349,6 +350,15 @@ Takes as input 2 arguments:
 ```gdscript
 checkCustomGamemode("yourmod","coolmode")
 ```
+---
+## [PackedScene[]](https://docs.godotengine.org/en/stable/classes/class_packedscene.html) shuffleBosses()
+
+Resets and shuffles the boss queue array, including custom bosses
+
+```gdscript
+shuffleBosses()
+```
+
 ---
 ## _[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)_ addTitleWindow(name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),pos:[Vector2i](https://docs.godotengine.org/en/stable/classes/class_vector2i.html),buttonArgs={"has"=false,"name"="button"})
 
