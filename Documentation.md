@@ -16,7 +16,8 @@
 | *void*                                                                             | addCharacterItemName(modName:[String](https://docs.godotengine.org/en/stable/classes/class_string.html), charName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), itemName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html) , newName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html))                                                                                                                                                                                                                                                                                                             |
 | *void*                                                                             | AddCustomGamemode(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), modeName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), modeIconPath: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), iconColor: [Color](https://docs.godotengine.org/en/stable/classes/class_color.html),  spawnEnemies: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) = true, spawnBosses: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) = true, timed: [float](https://docs.godotengine.org/en/stable/classes/class_float.html) = 0.0, extraReadyCall: [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html) = func(): pass ) |
 | [Window](https://docs.godotengine.org/en/stable/classes/class_window.html)         | addGameWindow(name: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), rad: [int](https://docs.godotengine.org/en/stable/classes/class_int.html),size: [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html), parent: [Node](https://docs.godotengine.org/en/stable/classes/class_node.html), camera: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)= true, z_index:  [int](https://docs.godotengine.org/en/stable/classes/class_int.html), no_drag: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)) |
-| [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) | addTitleWindow(name: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), pos: [Vector2i](https://docs.godotengine.org/en/stable/classes/class_vector2i.html), buttonArgs={"has"=false,"name"="button"})                                                                                                                                                                                                                                                                                                                                                                      |
+| *void*                                                                                 | addTitleWindow(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), name:  [String](https://docs.godotengine.org/en/stable/classes/class_string.html) , icon: [Texture2D](https://docs.godotengine.org/en/stable/classes/class_texture2d.html) , iconColor: [Color](https://docs.godotengine.org/en/stable/classes/class_color.html) , splitWindows: [Array](https://docs.godotengine.org/en/stable/classes/class_array.html))                                                                                                                                                                                                                                                                                                                |
+| TitleWindow                                                                            | createTitleWindow(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), name:  [String](https://docs.godotengine.org/en/stable/classes/class_string.html) , icon: [Texture2D](https://docs.godotengine.org/en/stable/classes/class_texture2d.html) , iconColor: [Color](https://docs.godotengine.org/en/stable/classes/class_color.html) , splitWindows: [Array](https://docs.godotengine.org/en/stable/classes/class_array.html))                                                                                                                                                                                                                                                                                                             |
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)             | checkCustomGamemode(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), modeName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html))                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | [Array](https://docs.godotengine.org/en/stable/classes/class_array.html) | shuffleBosses()                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 ## Proprieties
@@ -361,19 +362,35 @@ shuffleBosses()
 ```
 
 ---
-## _[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)_ addTitleWindow(name:[String](https://docs.godotengine.org/en/stable/classes/class_string.html),pos:[Vector2i](https://docs.godotengine.org/en/stable/classes/class_vector2i.html),buttonArgs={"has"=false,"name"="button"})
+## *void* addTitleWindow(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), name:  [String](https://docs.godotengine.org/en/stable/classes/class_string.html) , icon: [Texture2D](https://docs.godotengine.org/en/stable/classes/class_texture2d.html) , iconColor: [Color](https://docs.godotengine.org/en/stable/classes/class_color.html) , splitWindows: [Array](https://docs.godotengine.org/en/stable/classes/class_array.html))
 
-> [!NOTE]
->  work in progress
+Adds a title window that will be created whenever the title screen loads, and when pressed will split into the splitWindows array windows
 
-Creates a title window, can only be called if in the title scene, returns a [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) with the structure {"window" = The window object, "button"= The button object}
+Takes as input 5 argument:
 
-Takes as input 3 argument:
-
-- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) name: The name of the window
-- [Vector2](https://docs.godotengine.org/en/stable/classes/class_vector2.html) pos: The position of the window
-- [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) buttonArgs: Dictionary with structure {"has"= if true, create button, "name" = name of the button}
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modName: The name your mod
+-  [String](https://docs.godotengine.org/en/stable/classes/class_string.html) name: The name of the window
+- [Texture2D](https://docs.godotengine.org/en/stable/classes/class_texture2d.html) icon: The background icons of the window
+- [Color](https://docs.godotengine.org/en/stable/classes/class_color.html) iconColor: The color of the icons
+-  [Array](https://docs.godotengine.org/en/stable/classes/class_array.html) splitWindows: The windows the window will split into
 
 ```gdscript
-addTitleWindow("debug",Vector2(100,200),{"has"=true,"name"="test"})
+addTitleWindow("yourmod","debug",icon_texture,Color.YELLOW,[load("res://mods-unpacked/yourmod/titleWindow.tscn")])
+```
+
+---
+## TitleWindow createTitleWindow(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), name:  [String](https://docs.godotengine.org/en/stable/classes/class_string.html) , icon: [Texture2D](https://docs.godotengine.org/en/stable/classes/class_texture2d.html) , iconColor: [Color](https://docs.godotengine.org/en/stable/classes/class_color.html) , splitWindows: [Array](https://docs.godotengine.org/en/stable/classes/class_array.html))
+
+Creates a title window, and when pressed will split into the splitWindows array windows, returns a TitleWindow object
+
+Takes as input 5 argument:
+
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modName: The name your mod
+-  [String](https://docs.godotengine.org/en/stable/classes/class_string.html) name: The name of the window
+- [Texture2D](https://docs.godotengine.org/en/stable/classes/class_texture2d.html) icon: The background icons of the window
+- [Color](https://docs.godotengine.org/en/stable/classes/class_color.html) iconColor: The color of the icons
+-  [Array](https://docs.godotengine.org/en/stable/classes/class_array.html) splitWindows: The windows the window will split into
+
+```gdscript
+createTitleWindow("yourmod","debug",icon_texture,Color.YELLOW,[load("res://mods-unpacked/yourmod/titleWindow.tscn")])
 ```
