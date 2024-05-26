@@ -9,6 +9,7 @@
 | *void*                                                                             | addBossToQueue(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), name: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), pos: [int](https://docs.godotengine.org/en/stable/classes/class_int.html))                                                                                                                                                                                                                                                                                                                                     |
 | *void*                                                                             | resetModBosses(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html))                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | *void*                                                                             | resetModBossQueue(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html))                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| *void*                                                                                 | addAmbushToPool(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), name: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), chance: [float](https://docs.godotengine.org/en/stable/classes/class_float.html),  delay_minutes: [float](https://docs.godotengine.org/en/stable/classes/class_float.html) = 0.0)                                                                                                                                                                                                                                                                                                                                                                                                      |
 | *void*                                                                             | addItemsToPool(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), upgrades: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html))                                                                                                                                                                                                                                                                                                                                                                                                    |
 | *void*                                                                             | resetModItems(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html))                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | *void*                                                                             | AddCustomCharacter(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), charName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), data: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), ability: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html))                                                                                                                                                                                                                 |
@@ -219,7 +220,25 @@ Takes as input 1 argument:
 ```gdscript
 resetModBossQueue("yourmod")
 ```
+---
+## *void* addAmbushToPool(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), name: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), chance: [float](https://docs.godotengine.org/en/stable/classes/class_float.html),  delay_minutes: [float](https://docs.godotengine.org/en/stable/classes/class_float.html) = 0.0)
 
+Adds an ambush to the ambush pool, ambushes are random events that happen every 30 seconds after the 5 minutes mark, the time can be changed in ModUtils configs
+
+Loads 1 file:
+
+- mods-unpacked/ModName/extensions/src/ambush/Ambushname/**Ambushname.tscn**: Ambush scene
+
+Takes as input 4 argument:
+
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modName: The name of your mod
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) name: The name of your ambush
+- [float](https://docs.godotengine.org/en/stable/classes/class_float.html) chance: The chance of your ambush being chosen (0.0-1.0)
+- [float](https://docs.godotengine.org/en/stable/classes/class_float.html) delay_minutes: How much time in minutes has to pass before the ambush can be selected (still after the 5 minutes)
+
+```gdscript
+addAmbushToPool("yourmod","ambush",0.6,2)
+```
 ---
 ## _void_ addItemsToPool(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), upgrades: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html))
 
