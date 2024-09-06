@@ -41,3 +41,4 @@ Documentation: https://github.com/ombrellus/ModUtils/wiki/Documentation
 
 Other guides:
 * [Custom enemy](https://github.com/ombrellus/ModUtils/wiki/Custom-enemy-guide)
+* [Custom character](https://github.com/ombrellus/ModUtils/wiki/Custom-character-guide)
