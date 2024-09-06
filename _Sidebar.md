@@ -6,3 +6,4 @@
 
 * Guides
   * [Custom enemy](https://github.com/ombrellus/ModUtils/wiki/Custom-enemy-guide)
+  * [Custom character](https://github.com/ombrellus/ModUtils/wiki/Custom-character-guide)
