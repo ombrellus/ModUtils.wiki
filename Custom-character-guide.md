@@ -175,7 +175,7 @@ var charAbility:Dictionary={
 Go [here](https://github.com/ombrellus/ModUtils/wiki/Documentation#dictionarycustomcharability) for a description of every field.
 ## Loading the character
 
-To load the enemy you just need to use the [addCustomCharacter](https://github.com/ombrellus/ModUtils/wiki/Documentation#intaddcustomcharactermodname-stringdatadictionaryability-dictionary)method.
+To load the character you just need to use the [addCustomCharacter](https://github.com/ombrellus/ModUtils/wiki/Documentation#intaddcustomcharactermodname-stringdatadictionaryability-dictionary) method.
 
 ```gdscript
 @onready var modUtils = get_node("/root/ModLoader/ombrellus-modutils")
