@@ -120,7 +120,7 @@ Go [here](https://github.com/ombrellus/ModUtils/wiki/Documentation#dictionarycus
 
 useAbility function:
 
-```
+```gdscript
 func useAbilityFunction(abilityNum, player):
 	if coolAbilityCount > 0:
 		if Global.escaped:
