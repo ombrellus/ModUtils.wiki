@@ -10,9 +10,12 @@
 | *void*                                                                                 | resetModBosses(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html))                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | *void*                                                                                 | resetModBossQueue(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html))                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | *void*                                                                                 | addAmbushToPool(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), name: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), chance: [float](https://docs.godotengine.org/en/stable/classes/class_float.html),  delay_minutes: [float](https://docs.godotengine.org/en/stable/classes/class_float.html) = 0.0)                                                                                                                                                                                                                             |
-| *void*                                                                                 | addItemsToPool(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), upgrades: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html))                                                                                                                                                                                                                                                                                                                                                                                                    |
+| *void*                                                                                 | addItemsToPool(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), upgrades: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), upgradesCurrency: [int](https://docs.godotengine.org/en/stable/classes/class_int.html) = -1 )                                                                                                                                                                                                                                                                                                      |
+| *void*                                                                                 | addItemsToCustomShop(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), upgrades: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), currencyId: [int](https://docs.godotengine.org/en/stable/classes/class_int.html), upgradesCurrency: [int](https://docs.godotengine.org/en/stable/classes/class_int.html) = -1 )                                                                                                                                                                                                              |
 | *void*                                                                                 | resetItemVariables()                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | *void*                                                                                 | resetModItems(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html))                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html)                   | addCustomCurrency(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), data: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html))                                                                                                                                                                                                                                                                                                                                                                                                     |
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html)                   | getCurrencyId(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), name: [String](https://docs.godotengine.org/en/stable/classes/class_string.html) )                                                                                                                                                                                                                                                                                                                                                                                                                |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html)                   | addCustomCharacter(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), charName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), data: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), ability: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html))                                                                                                                                                                                                                 |
 | [int](https://docs.godotengine.org/en/stable/classes/class_int.html)                   | getCharacterId(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), name: [String](https://docs.godotengine.org/en/stable/classes/class_string.html) )                                                                                                                                                                                                                                                                                                                                                                                                               |
 | *void*                                                                                 | addCharacterItemIcon(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), charName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), itemName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html) , iconPath: [String](https://docs.godotengine.org/en/stable/classes/class_string.html))                                                                                                                                                                                                                         |
@@ -26,6 +29,7 @@
 | Type                                                                                 | Name              |
 | ------------------------------------------------------------------------------------ | ----------------- |
 | [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)   | customUpgrades    |
+| [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)   | customCurrencies  |
 | [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html)   | customCharAbility |
 | [Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) | customBosses      |
 | [Dictionary[]](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) | customBossQueue   |
@@ -63,6 +67,22 @@ Dictionary entry structure:
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html) weight: The weight of your item
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html) _weight: Idk
 - [float](https://docs.godotengine.org/en/stable/classes/class_float.html) baseWeight: Idk
+
+---
+## [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) customCurrencies
+
+Holds the various modded currencies data
+
+Dictionary entry structure:
+
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) name: Name of the currency
+- [Color](https://docs.godotengine.org/en/stable/classes/class_color.html) color: Color of the currency
+- [Texture2D](https://docs.godotengine.org/en/stable/classes/class_texture2d.html) icon: Icon of the currency
+- [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) show: If true, show the currency in game
+- [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) shop: If true, give currency it's own shop
+- [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html) check: Needs to return the current value of the currency
+- [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html) use: Called when a certain amount has to be deducted from the currency value (has 1 input, the amount as [int](https://docs.godotengine.org/en/stable/classes/class_int.html))
+- [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html) reset: Called when the currency value has to be reset
 
 ---
 
@@ -195,8 +215,8 @@ Takes as input 4 argument:
 
 - [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modName: The name of your mod
 - [String](https://docs.godotengine.org/en/stable/classes/class_string.html) name: The name of your boss
-- [float](https://docs.godotengine.org/en/stable/classes/class_float.html) possibility: The chance of your boss to be added in the shuffled queue (0.0-1.0)
-- [int](https://docs.godotengine.org/en/stable/classes/class_int.html) amount: How many times your boss appears in the shuffled boss queue
+- [float](https://docs.godotengine.org/en/stable/classes/class_float.html) possibility: The chance of your boss to be added in the shuffled queue (0.0-1.0) (optional, default 1.0)
+- [int](https://docs.godotengine.org/en/stable/classes/class_int.html) amount: How many times your boss appears in the shuffled boss queue (optional, default 1)
 
 ```gdscript
 addBossToPool("yourmod","the_boss",0.7,2)
@@ -249,19 +269,35 @@ addAmbushToPool("yourmod","ambush",0.6,2)
 ```
 
 ---
-## _void_ addItemsToPool(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), upgrades: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html))
+## _void_ addItemsToPool(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), upgrades: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), upgradesCurrency: [int](https://docs.godotengine.org/en/stable/classes/class_int.html) = -1)
 
 Adds your custom items to the customItems array
 
-Takes as input 2 argument:
+Takes as input 3 argument:
 
 - [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modName: The name of your mod
 - [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) upgrades: The data of your items
+- [int](https://docs.godotengine.org/en/stable/classes/class_int.html) upgradesCurrency: The custom currency id that the upgrades will use (optional)
 
 ```gdscript
 addItemsToPool("yourmod",data)
 ```
 
+---
+## _void_ addItemsToCustomShop(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), upgrades: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html), currencyId: [int](https://docs.godotengine.org/en/stable/classes/class_int.html), upgradesCurrency: [int](https://docs.godotengine.org/en/stable/classes/class_int.html) = -1)
+
+Adds your custom items to the customItems array
+
+Takes as input 3 argument:
+
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modName: The name of your mod
+- [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) upgrades: The data of your items
+- [int](https://docs.godotengine.org/en/stable/classes/class_int.html) currencyId: The custom currency shop id 
+- [int](https://docs.godotengine.org/en/stable/classes/class_int.html) upgradesCurrency: The custom currency id that the upgrades will use (optional) 
+
+```gdscript
+addItemsToCustomShop("yourmod",data, currency_id, currency_id)
+```
 ---
 ## _void_ resetItemVariables()
 
@@ -283,6 +319,35 @@ Takes as input 1 argument:
 ```gdscript
 resetModUpgrades("yourmod")
 ```
+
+---
+## [int](https://docs.godotengine.org/en/stable/classes/class_int.html) addCustomCurrency(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html), data: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html))
+
+Adds a custom currency to the game, creating a shop if stated in the currency data, returns the currency numerical id, used to give custom items this type of currency
+
+Takes as input 2 argument:
+
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modName: The name of your mod
+- [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html) data: The data of your currency
+
+```gdscript
+addCustomCurrency("yourmod", data)
+```
+
+---
+## [int](https://docs.godotengine.org/en/stable/classes/class_int.html) getCurrencyId(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html),name: [String](https://docs.godotengine.org/en/stable/classes/class_string.html))
+
+Returns the numerical id of the selected custom currency
+
+Takes as input 2 argument:
+
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) modName: The name of your mod
+- [String](https://docs.godotengine.org/en/stable/classes/class_string.html) name: The name of your currency
+
+```gdscript
+getCurrencyId("yourmod","char_internal_name")
+```
+
 
 ---
 ## [int](https://docs.godotengine.org/en/stable/classes/class_int.html) addCustomCharacter(modName: [String](https://docs.godotengine.org/en/stable/classes/class_string.html),data:[Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html),ability: [Dictionary](https://docs.godotengine.org/en/stable/classes/class_dictionary.html))
